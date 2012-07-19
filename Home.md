@@ -1,1 +1,1 @@
-Welcome to the tinia wiki!
+See the [Frequently asked questions](Frequently asked questions).
