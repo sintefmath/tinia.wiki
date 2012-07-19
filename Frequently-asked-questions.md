@@ -21,7 +21,7 @@ What is Tinia not?
 
 What is a Job in Tinia?
 -----------------------
-A [Job](@ref tinia::jobcontroller::Job) is the core of a Tinia program.
+A Job is the core of a Tinia program.
 A Job by itself does not constitute a full program, but by using the Tinia program
 it becomes a full program.
 
