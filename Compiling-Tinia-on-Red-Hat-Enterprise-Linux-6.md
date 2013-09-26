@@ -55,7 +55,7 @@ To test if the installation was successful, you can run the command
 ```LD_LIBRARY_PATH="<install path for tinia>/lib" <install path for tinia>/bin/simple_qt_job```
 
 ## Setting up Apache HTTPD
-
+### Making a local setup if you lack root access
 If you lack root access, you need to make a local a local httpd-configuration file with write permissions for your desired user. First you must copy over the httpd folder to a local folder:
 
 ```cp -r /etc/httpd ./```
@@ -74,6 +74,7 @@ You then need to edit the ```httpd/conf/httpd.conf``` to match your new location
     ServerRoot <some dir>/httpd
     Listen 8080
 
+### Configuring mod_trell
 In the httpd.conf file we also need to configure mod_trell. At the bottom of ```httpd.conf``` insert
 
 
