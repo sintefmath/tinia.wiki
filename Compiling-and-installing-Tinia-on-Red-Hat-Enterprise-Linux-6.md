@@ -62,12 +62,12 @@ If you lack root access, you need to make a local a local httpd-configuration fi
 
 Then we need to fix some symlinks:
 
-    rm logs modules run
+    rm httpd/logs httpd/modules httpd/run
 
 then create them again (some just as empty folders):
 
-    mkdir logs run
-    ln -s /etc/modules modules
+    mkdir httpd/logs httpd/run
+    ln -s /etc/modules httpd/modules
 
 You then need to edit the ```httpd/conf/httpd.conf``` to match your new location. You want to change the ```ServerRoot``` property to the location of your new httpd folder. You will also need to change the listen port to 8080, so set ```Listen``` to 8080:
 
