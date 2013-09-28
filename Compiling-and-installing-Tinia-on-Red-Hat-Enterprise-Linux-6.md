@@ -56,7 +56,7 @@ To test if the installation was successful, you can run the command
 
 ## Setting up Apache HTTPD
 ### Making a local setup if you lack root access
-If you lack root access, you need to make a local a local httpd-configuration file with write permissions for your desired user. First you must copy over the httpd folder to a local folder:
+If you lack root access, you need to make a local httpd-configuration file with write permissions for your desired user. First you must copy over the httpd folder to a local folder:
 
 ```cp -r /etc/httpd ./```
 
