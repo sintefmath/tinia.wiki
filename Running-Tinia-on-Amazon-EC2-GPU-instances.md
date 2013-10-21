@@ -7,7 +7,7 @@
 1. ´sudo cp /etc/X11/XF86Config /etc/X11/xorg.conf´
 1. Start X ´sudo X:0´
 1. ´export DISPLAY=:0´
-1. Execute ´xhost + local´ (yes this is a security hole).
+1. Execute ´xhost +local:´
 1. Test that you can start glxgears
 1. Download and install Tinia, HEAD is currently not working, use commit 933b7ac77e721716aec9d5d4986ba285cfb65dd6
 
