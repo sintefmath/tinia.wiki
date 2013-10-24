@@ -9,7 +9,7 @@ fairly recent C++ compiler supporting C++11.
 Compilation on Ubuntu 13.10
 ---------------------------
 
-`$ sudo apt-get install libxml2-dev libglew-dev libglm-dev libqt4-dev libapr1-dev cmake libboost-all-dev build-essential apache2-dev apache2´
+`$ sudo apt-get install libxml2-dev libglew-dev libglm-dev libqt4-dev libapr1-dev cmake libboost-all-dev build-essential apache2-dev apache2 git´
 
 Compilation on Ubuntu 12.04 and 12.10
 ---------------------------
