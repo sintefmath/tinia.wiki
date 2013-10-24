@@ -2,6 +2,7 @@
 1. Start an Ubuntu Server 13.04 HVM
 1. Install linux-image-extra `sudo apt-get install linux-image-extra-$(uname -r) x11-xserver-utils`
 1. Install CUDA from www.nvidia.com/cuda
+
 1. Execute ´sudo modprobe nvidia´
 1. Enable headless mode by executing ´sudo sudo nvidia-xconfig --enable-all-gpus´
 1. ´sudo cp /etc/X11/XF86Config /etc/X11/xorg.conf´
