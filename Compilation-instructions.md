@@ -6,10 +6,27 @@ Visual Studio 2010.
 Other fairly recent *NIXes will probably work, as long as they have a
 fairly recent C++ compiler supporting C++11.
 
+A note on the server module on Linux
+---------------------------
+You need to run the apache2 server from a user that has access to the X system. The easiest way to achieve this is to disable X access control from local connections, i.e. issue the command
+
+    xhost +local: 
+
 Compilation on Ubuntu 13.10
 ---------------------------
+You need to install the required packages, this can be done with the command
 
-`$ sudo apt-get install libxml2-dev libglew-dev libglm-dev libqt4-dev libapr1-dev cmake libboost-all-dev build-essential apache2-dev apache2 git´
+    $ sudo apt-get install libxml2-dev libglew-dev libglm-dev libqt4-dev libapr1-dev cmake libboost-all-dev build-essential apache2-dev apache2 git
+
+Then you need to checkout tinia from github:
+    git clone https://github.com/sintefmath/tinia.git
+
+and finally run cmake and make out of source:
+
+    mkdir tinia-build
+    cd tinia-build
+    cmake ../tinia
+    make -j9
 
 Compilation on Ubuntu 12.04 and 12.10
 ---------------------------
@@ -124,4 +141,3 @@ packages leading to the so called Windows DLL-hell.
 
 For invoking Tinia-application you can ensure that the above directories are
 _first_ in your path, this should be acceptable for developement. 
-
