@@ -39,4 +39,6 @@ Once X is up and running it is time to test some OpenGL-rendering. Either detach
 If everything worked you should get some output after a couple seconds telling you the achieved FPS (it will typically be around 17 000 FPS).
 
 ## Installing Tinia
-[Download and install Tinia as per the usual directions.](https://github.com/sintefmath/tinia/wiki/Compilation-instructions)
+[Download and install Tinia as per the usual directions.](https://github.com/sintefmath/tinia/wiki/Compilation-instructions) with one amendment: You need to pass the -DTinia_AMAZON=ON option to cmake, i.e. when you run the cmake configuration you need to execute:
+
+    cmake <other options here> -DTinia_AMAZON=ON
