@@ -92,7 +92,7 @@ you have installed.
 - Qt 4.8 from <http://qt.nokia.com/downloads> you need just the [Qt libraries](http://qt.nokia.com/downloads/windows-cpp-vs2010), but
   feel free to grab the larger SDK packages if you prefer them. 
 - A precompiled archive of [Boost](http://www.boost.org), [GLEW](http://glew.sf.net) and [GLM](http://glm.g-truc.net/)
-  from can be downloaded from our [Github](https://github.com/downloads/hetcomp/tinia/Tinia_3rdParty-18.07.12.zip) page.
+  from can be downloaded from [here](https://s3-eu-west-1.amazonaws.com/tinia/tinia_3rdparty_2013_04_19_MSVC10_MSVC90.zip).
   
 ### Generating a Visual Studio Solution file
 
