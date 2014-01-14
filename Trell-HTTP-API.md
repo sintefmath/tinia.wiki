@@ -12,7 +12,7 @@ Add the following XML document in POST:
 
     <?xml version="1.0"?>
     <query xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xmlns="http://cloudviz.sintef.no/trell/1.0">'+
+        xmlns="http://cloudviz.sintef.no/trell/1.0">
       <addJob>
         <job>JOBID</job>
         <application>BINARY NAME<application/>
@@ -28,7 +28,7 @@ Add the following XML document in POST:
 
     <?xml version="1.0"?>
     <query xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xmlns="http://cloudviz.sintef.no/trell/1.0">'+
+        xmlns="http://cloudviz.sintef.no/trell/1.0">
       <killJob>
         <job>JOBID</job>
         <force>FORCE</force>
