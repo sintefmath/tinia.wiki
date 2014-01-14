@@ -8,9 +8,10 @@ All requests are prefixed with ```<baseurl>```, which is either ```http://server
 
 Gets the xml-representation of the (diff, if ```timestamp```> 0) renderlist. 
 
-```timestamp``` is used to handle updates to the renderlist, always supply the latest revision fetched (start is 0)
+**Parameters**
+* ```timestamp``` is used to handle updates to the renderlist, always supply the latest revision fetched (start is 0)
 
-```key``` should be the key for the viewer in the ExposedModel (usually just "viewer").
+* ```key``` should be the key for the viewer in the ExposedModel (usually just "viewer").
 
 ### Getting a snapshot
 
@@ -18,9 +19,10 @@ Gets the xml-representation of the (diff, if ```timestamp```> 0) renderlist.
 
 This will return a png-encoded image with the specified width and height.
 
-```key``` should be the key for the viewer in the ExposedModel (usually just "viewer").
+**Parameters**
+* ```key``` should be the key for the viewer in the ExposedModel (usually just "viewer").
 
-```timestamp``` is used to prevent caching (and must always be present). A smart value is the current timestamp, but any integer value will suffice.
+* ```timestamp``` is used to prevent caching (and must always be present). A smart value is the current timestamp, but any integer value will suffice.
 
 ### Updating the ExposedModel on the server
 
@@ -34,7 +36,8 @@ This will accept the full XML-document of the current ExposedModel as POST data.
 
 Returns the latest (diff) for the ExposedModel.
 
-```revision``` latest revision obtained, starting at 0.
+**Parameters**
+* ```revision``` latest revision obtained, starting at 0.
 
 ### Getting a snapshot AND updating image in one request
 
