@@ -15,7 +15,7 @@ Gets the xml-representation of the (diff, if ```timestamp```> 0) renderlist.
 
 ### Getting a snapshot
 
-```<baseurl>/snapshot.png?key=<viewerkey>&timestamp=<currentime>&width=<width in px>&height=<height in px>```
+```<baseurl>/snapshot.png?key=<viewerkey>&timestamp=<currenttime>&width=<width in px>&height=<height in px>```
 
 This will return a png-encoded image with the specified width and height.
 
