@@ -23,7 +23,7 @@ Once installed, we need to load the nvidia module, so execute
 
     sudo modprobe nvidia
 
-Enable headless mode by executing ´sudo sudo nvidia-xconfig --enable-all-gpus´. The default configuration will create XF86Config, but we need xorg.conf so do a 
+Enable headless mode by executing ```sudo sudo nvidia-xconfig --enable-all-gpus```. The default configuration will create XF86Config, but we need xorg.conf so do a 
 
     sudo cp /etc/X11/XF86Config /etc/X11/xorg.conf
 
@@ -39,6 +39,6 @@ Once X is up and running it is time to test some OpenGL-rendering. Either detach
 If everything worked you should get some output after a couple seconds telling you the achieved FPS (it will typically be around 17 000 FPS).
 
 ## Installing Tinia
-You just need one small alteration from the [ordinary installation instructions for Tinia](https://github.com/sintefmath/tinia/wiki/Compilation-instructions): You need to pass the -DTinia_AMAZON=ON option to cmake, i.e. when you run the cmake configuration you need to execute:
+You just need one small alteration from the [ordinary installation instructions for Tinia](https://github.com/sintefmath/tinia/wiki/Compilation-instructions): You need to pass the ```-DTinia_AMAZON=ON``` option to cmake, i.e. when you run the cmake configuration you need to execute:
 
     cmake <other options here> -DTinia_AMAZON=ON
