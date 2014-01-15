@@ -45,6 +45,6 @@ Returns the latest (diff) for the ExposedModel.
 
 This is a convenience function to reduce the number of HTTP requests. The ExposedModel update should be appended as POST data. The server will parse the XML data, and then generate the latest OpenGL image and return it. Alternate version of this is 
 
-'''<baseurl>/snapshot.txt?width=<width>&height=<height>&key=<viewer key>&timestamp=<timestamp>```
+    <baseurl>/snapshot.txt?width=<width>&height=<height>&key=<viewer key>&timestamp=<timestamp>
 
 which will return the image as base64-encoded png image (used by the JavaScript client).
