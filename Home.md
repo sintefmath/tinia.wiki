@@ -2,6 +2,7 @@ Welcome to the Tinia Wiki!
 ==========================
 A Doxygen generated API-reference is available at http://doc.tinia.org.
 The Doxygen also contains well documented tutorials in order to get started.
+We also provide documentation of the [http api](wiki/Tinia-HTTP-Job-API) and the [Trell http api](wiki/Trell-HTTP-API).
 
 The [compilation instructions](wiki/Compilation-instructions) details how to get started on Linux and Windows.
 
