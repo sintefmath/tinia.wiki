@@ -15,7 +15,7 @@ Currently we have to use the drivers from the CUDA package to get headless rende
     sudo apt-get update
     sudo apt-get install cuda-5-5
 
-4. Install linux-image-extra and x11-xserver-utils (they will be needed by the nvidia module and we need the X tools later on)
+4. Install ```linux-image-extra``` and ```x11-xserver-utils``` (they will be needed by the nvidia module and we need the X tools later on)
 
     sudo apt-get install linux-image-extra-$(uname -r) x11-xserver-utils mesa-utils
 
