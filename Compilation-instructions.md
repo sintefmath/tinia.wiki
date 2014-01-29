@@ -82,7 +82,7 @@ Compilation on Windows 7 with Visual Studio 2010
 To compile on Windows it is required to download and install several
 thirdparty packages. 
 
-Compilation and running on Windows is definitively quite complicated, 
+Compilation and running on Windows is definitely quite complicated, 
 and it is not possible to guarantee 100% compatability with other software
 you have installed.
 
