@@ -27,5 +27,5 @@ it becomes a full program.
 
 Is the ExposedModel thread safe?
 --------------------------------
-Yes. You can alter the ExposedModel from whichever thread you'd like. We make
-sure GUI updating is done in the correct thread.
+Yes. All access to the ExposedModel is kept synchronized through an internal mutex. You can alter the ExposedModel from whichever thread you'd like. We make
+sure GUI updating is done in the correct thread. 
