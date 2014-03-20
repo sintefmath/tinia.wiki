@@ -22,7 +22,7 @@ To install these packages, issue the following two commands:
 ## Installing and compiling GLEW
 
 You need to manually install and compile [GLEW (The OpenGL Extension Wrangler Library)](http://glew.sourceforge.net/). You can download the newest [version (1.10.0) of GLEW here](http://sourceforge.net/projects/glew/files/glew/1.10.0/glew-1.10.0.tgz/download). 
-The following commands compiles and install GLEW to a folder of your choosing (e.g. /home/<username>/local):
+The following commands compiles and install GLEW to a folder of your choosing (e.g. ```/home/<username>/local```):
 
     tar xvf <path to downloaded glew-1.10.0.tgz>
     GLEW_DEST=<install path for GLEW> make install
@@ -50,9 +50,9 @@ To test if the installation was successful, you can run the command
 
 ```<install path for tinia>/bin/simple_qt_job```
 
-(Note that you need to have ```<install path for tinia>/lib``` in ```LD_LIBRARY_PATH``` so you might need to start it with
+(Note that you need to have ```<install path for tinia>/lib``` (as well as the library directory for glew, which should be ```<install path for glew>/lib64``` in ```LD_LIBRARY_PATH``` so you might need to start it with
 
-```LD_LIBRARY_PATH="<install path for tinia>/lib" <install path for tinia>/bin/simple_qt_job```
+```LD_LIBRARY_PATH="<install path for tinia>/lib:<install path for glew>/lib64" <install path for tinia>/bin/simple_qt_job```
 
 ## Setting up Apache HTTPD
 ### Making a local setup if you lack root access
