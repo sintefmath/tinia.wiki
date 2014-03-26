@@ -5,9 +5,6 @@ There have been some reports on Apache setups giving grief to access the trell c
 Add 
 
     <Directory /usr/var/trell/>
-        Options +Indexes
-        AllowOverride All
-        Order deny,allow
         Allow from all
     </Directory>
 
