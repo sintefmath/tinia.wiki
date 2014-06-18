@@ -4,8 +4,11 @@ There have been some reports on Apache setups giving grief to access the trell c
 
 Add 
 
-    <Directory /usr/var/trell/>
-        Allow from all
+    <Directory /usr/var/trell>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
     </Directory>
+
 
 to the ```/etc/apache2/apache2.conf``` file.
