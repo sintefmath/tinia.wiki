@@ -12,3 +12,5 @@ Add
 
 
 to the ```/etc/apache2/apache2.conf``` file.
+
+Update 20140622: It may also be required to add the statement ```Satisfy Any``` to the section above. Your mileage may vary.
