@@ -77,6 +77,35 @@ system with the following command:
 
 `$ sudo dpkg -i tinia-0.1.0-Linux.deb`
 
+
+Compilation on Ubuntu 14.04
+----------------------------
+Follow the instructions for Ubuntu 13.04. In case of compilation error during `$ make` of the form
+
+    make[2]: *** No rule to make target '/usr/lib/x86_64-linux-gnu/libGL.so', needed by 'src/qtcontroller/libtinia_qtcontroller.so'.  Stop.
+
+try the following:
+
+The target described above is a link, pointing as
+
+    /usr/lib/x86_64-linux-gnu/libGL.so -> mesa/libGL.so -> libGL.so.1.2.0
+
+where `libGL.so.1.2.0` does not exist. Verify that `/usr/lib/libGL.so` points to a valid library, by
+
+    $ ls -l /usr/lib/libGL.so
+
+which on the test system gives a two step link path as
+
+    /usr/lib/libGL.so -> libGL.so.1 -> libGL.so.331.62
+
+where the `libGL.so.331.62` is the version installed by the Nvidia driver. Therefore, make the troubled link point to the existing `libGL.so` file, by (and adjusting to the correct filenames on your system)
+
+    $ sudo rm /usr/lib/x86_64-linux-gnu/libGL.so
+    $ sudo ln -s /usr/lib/libGL.so.1 /usr/lib/x86_64-linux-gnu/libGL.so
+
+When this is done, try to run `make` again.
+
+
 Compilation on Windows 7 with Visual Studio 2010
 ------------------------------------------------
 To compile on Windows it is required to download and install several
