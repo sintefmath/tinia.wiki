@@ -6,6 +6,34 @@ Visual Studio 2010.
 Other fairly recent *NIXes will probably work, as long as they have a
 fairly recent C++ compiler supporting C++11.
 
+A note on a recently added dependency (TurboJpeg)
+---------------------------
+As of October the 15th, 2014, Tinia depends on the library TurboJpeg (http://www.libjpeg-turbo.org/Main/HomePage) for its server module. Given the current state of Tinia, this will not be immediately tested on the platforms listed below, but the instructions for installing this third party component on Ubuntu 14.04 is as follows:
+
+Installing through apt-get install from default repositories will not do, since that only installs the static library and we need the shared one. Start by installing nasm,
+
+    sudo apt-get install nasm
+
+and then download and build libjpeg-turbo similarly to this:
+
+    mkdir tmp
+    cd tmp
+    svn co svn://svn.code.sf.net/p/libjpeg-turbo/code
+    cd trunk
+    autoreconf -fiv
+    mkdir build
+    cd build
+    sh ../configure
+    make
+
+When this builds properly, install with 
+
+    sudo make install
+
+which will (on at least one Ubuntu 14.04 installation) place the library and header file under /opt. One may have to add /opt/libjpeg-turbo/lib64 (or whichever location the system made use of) to the file /etc/ld.so.conf.d/local.conf followed by a rerun of ldconfig. (Other mechanisms for specifying library locations may be used, like, e.g., setting LD_LIBRARY_PATH.)
+
+When this is done, the CMake scripts of Tinia should be able to find both the header turbojpeg.h and the library libturbojpeg.so. If not, check if the CMakeLists.txt needs to be told about new hints for places to look for these files.
+
 A note on the server module on Linux
 ---------------------------
 You need to run the apache2 server from a user that has access to the X system. The easiest way to achieve this is to disable X access control from local connections, i.e. issue the command
