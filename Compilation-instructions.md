@@ -8,7 +8,7 @@ fairly recent C++ compiler supporting C++11.
 
 A note on a recently added dependency (TurboJpeg)
 ---------------------------
-As of October the 15th, 2014, Tinia depends on the library TurboJpeg (http://www.libjpeg-turbo.org/Main/HomePage) for its server module. Given the current state of Tinia, this will not be immediately tested on the platforms listed below, but the instructions for installing this third party component on Ubuntu 14.04 is as follows:
+As of October 15th, 2014, Tinia depends on the library TurboJpeg (http://www.libjpeg-turbo.org/Main/HomePage) for its server module. Given the current state of Tinia, this will not be immediately tested on the platforms listed below, but the instructions for installing this third party component on Ubuntu 14.04 is as follows:
 
 Installing through apt-get install from default repositories will not do, since that only installs the static library and we need the shared one. Start by installing nasm,
 
