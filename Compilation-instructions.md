@@ -10,7 +10,7 @@ A note on a recently added dependency (TurboJpeg)
 ---------------------------
 As of October 15th, 2014, Tinia depends on the library TurboJpeg (http://www.libjpeg-turbo.org/Main/HomePage) for its server module. Given the current state of Tinia, this will not be immediately tested on the platforms listed below, but the instructions for installing this third party component on Ubuntu 14.04 is as follows:
 
-Installing through apt-get install from default repositories will not do, since that only installs the static library and we need the shared one. Start by installing nasm,
+Installing through `apt-get install` from default repositories will not do, since that only installs the static library and we need the shared one. Start by installing `nasm`,
 
     sudo apt-get install nasm
 
@@ -30,9 +30,9 @@ When this builds properly, install with
 
     sudo make install
 
-which will (on at least one Ubuntu 14.04 installation) place the library and header file under /opt. One may have to add /opt/libjpeg-turbo/lib64 (or whichever location the system made use of) to the file /etc/ld.so.conf.d/local.conf followed by a rerun of ldconfig. (Other mechanisms for specifying library locations may be used, like, e.g., setting LD_LIBRARY_PATH.)
+which will (on at least one Ubuntu 14.04 installation) place the library and header file under `/opt`. One may have to add `/opt/libjpeg-turbo/lib64` (or whichever location the system made use of) to the file `/etc/ld.so.conf.d/local.conf` followed by a rerun of `ldconfig`. (Other mechanisms for specifying library locations may be used, like, e.g., setting `LD_LIBRARY_PATH`.)
 
-When this is done, the CMake scripts of Tinia should be able to find both the header turbojpeg.h and the library libturbojpeg.so. If not, check if the CMakeLists.txt needs to be told about new hints for places to look for these files.
+When this is done, the `CMake` scripts of Tinia should be able to find both the header `turbojpeg.h` and the library `libturbojpeg.so`. If not, check if the `CMakeLists.txt` needs to be told about new hints for places to look for these files.
 
 A note on the server module on Linux
 ---------------------------
