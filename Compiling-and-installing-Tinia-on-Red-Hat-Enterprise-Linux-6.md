@@ -78,9 +78,9 @@ You then need to edit the ```httpd/conf/httpd.conf``` to match your new location
 In the httpd.conf file we also need to configure mod_trell. At the bottom of ```httpd.conf``` insert
 
 
-    LoadModule trell_module <install path for Tinia>/var/trell/module/libmod_trell.so
+    LoadModule trell_module <install path for Tinia>/var/trell/module/libmod_tinia_trell.so
     TrellMasterId "trell_master"
-    TrellMasterExe "<install path for Tinia>/var/trell/bin/trell_master"
+    TrellMasterExe "<install path for Tinia>/var/trell/bin/tinia_trell_master"
     TrellAppRoot "<install path for Tinia>/var/trell/apps"
     TrellSchemaRoot "<install path for Tinia>/var/trell/schemas"
     TrellJobWWWRoot "<install path for Tinia>/var/trell/js"
