@@ -19,7 +19,7 @@ and then download and build libjpeg-turbo similarly to this:
     mkdir tmp
     cd tmp
     svn co svn://svn.code.sf.net/p/libjpeg-turbo/code
-    cd trunk
+    cd code/trunk
     autoreconf -fiv
     mkdir build
     cd build
