@@ -1,5 +1,7 @@
 # Adding a demo
 
+###(Currently only valid for havahol_demoStatic branch)
+
 The website found on `<your_domain>/trell/static/demoes.html` gives you a user friendly list of demoes which can be launched by just one click. In order to add a new demo, do the following:
 
 ### Step 1
